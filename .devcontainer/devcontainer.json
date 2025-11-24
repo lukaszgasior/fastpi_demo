@@ -1,0 +1,28 @@
+{
+	"name": "Python 3",
+	"image": "mcr.microsoft.com/devcontainers/python:2-3.12-bullseye",
+	"features": {
+		"ghcr.io/devcontainers/features/docker-in-docker:2": {},
+		"ghcr.io/azure/azure-dev/azd:latest": {},
+		"ghcr.io/devcontainers/features/node:1": {},
+		"ghcr.io/devcontainers/features/azure-cli:1": {},
+		"ghcr.io/jsburckhardt/devcontainer-features/uv:1": {}
+	},
+	// "forwardPorts": [],
+	// "postCreateCommand": "pip3 install --user -r requirements.txt",
+	"customizations": {
+		"vscode": {
+			"extensions": [
+				"charliermarsh.ruff",
+				"streetsidesoftware.code-spell-checker"
+			]
+		},
+		"settings": {
+			"remote.containers.copyGitConfig": true
+		}
+	},
+	"remoteUser": "vscode",
+	"mounts": [
+		"source=/mnt/c/Users/lukas/.gitconfig.local.devcontainers,target=/home/vscode/.gitconfig.local,type=bind,consistency=cached"
+	]
+}
